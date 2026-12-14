@@ -1,0 +1,467 @@
+{
+  "canonical_hash": "af0a0d187f174f6e43e38ca4705fe56d6cd5cbfc906620967e7cfebf374b9d0b",
+  "config": {
+    "diff_rate": 0.004,
+    "dst_start_utc": "2026-03-08T07:00:00Z",
+    "local_tz": "America/New_York (self-contained US 2007+ DST rule)",
+    "n_eval_events": 446,
+    "n_eval_noisy_cases": 12,
+    "n_labeled_diffs": 120,
+    "n_prod_events": 7206,
+    "n_prod_txns": 2400,
+    "n_traps": 30,
+    "seed": 20261214,
+    "utc_storage": true
+  },
+  "metrics": {
+    "DST": {
+      "details": [
+        {
+          "computed_biz_date": "2026-03-08",
+          "computed_utc": "2026-03-08T06:59:59Z",
+          "local_wall": "2026-03-08T01:59:59",
+          "note": "standard",
+          "ok": true
+        },
+        {
+          "computed_biz_date": "2026-03-08",
+          "computed_utc": "2026-03-08T07:00:01Z",
+          "local_wall": "2026-03-08T03:00:01",
+          "note": "daylight",
+          "ok": true
+        },
+        {
+          "computed_biz_date": "2026-11-01",
+          "computed_utc": "2026-11-01T05:30:00Z",
+          "local_wall": "2026-11-01T01:30:00",
+          "note": "ambiguous_fall_back_resolved_to_first_occurrence",
+          "ok": true
+        },
+        {
+          "computed_biz_date": null,
+          "computed_utc": null,
+          "local_wall": "2026-03-08T02:30:00",
+          "note": "nonexistent_time_rejected",
+          "ok": true
+        }
+      ],
+      "passed": 4,
+      "total": 4
+    },
+    "accuracy_all_classes": 0.92,
+    "confusion_matrix": {
+      "AMOUNT_MISMATCH": {
+        "AMOUNT_MISMATCH": 22,
+        "DUPLICATE": 0,
+        "MISSING": 1,
+        "NONE": 1,
+        "STATUS_MISMATCH": 0,
+        "UNATTRIBUTED": 0
+      },
+      "DUPLICATE": {
+        "AMOUNT_MISMATCH": 0,
+        "DUPLICATE": 21,
+        "MISSING": 0,
+        "NONE": 3,
+        "STATUS_MISMATCH": 0,
+        "UNATTRIBUTED": 0
+      },
+      "MISSING": {
+        "AMOUNT_MISMATCH": 0,
+        "DUPLICATE": 0,
+        "MISSING": 24,
+        "NONE": 0,
+        "STATUS_MISMATCH": 0,
+        "UNATTRIBUTED": 0
+      },
+      "NONE": {
+        "AMOUNT_MISMATCH": 0,
+        "DUPLICATE": 0,
+        "MISSING": 0,
+        "NONE": 30,
+        "STATUS_MISMATCH": 0,
+        "UNATTRIBUTED": 0
+      },
+      "STATUS_MISMATCH": {
+        "AMOUNT_MISMATCH": 0,
+        "DUPLICATE": 0,
+        "MISSING": 3,
+        "NONE": 0,
+        "STATUS_MISMATCH": 21,
+        "UNATTRIBUTED": 0
+      },
+      "UNATTRIBUTED": {
+        "AMOUNT_MISMATCH": 3,
+        "DUPLICATE": 0,
+        "MISSING": 0,
+        "NONE": 1,
+        "STATUS_MISMATCH": 0,
+        "UNATTRIBUTED": 20
+      }
+    },
+    "counts": {
+      "discrepancies": 10,
+      "ledger_entries": 7204,
+      "raw_events": 7204,
+      "resolutions": 10
+    },
+    "ingest_stats": {
+      "accepted": 7204,
+      "delivered": 7206,
+      "duplicate_ignored": 2,
+      "precision_repaired": 3
+    },
+    "macro_f1_5class": 0.9193587365015936,
+    "n_eval_cases": 150,
+    "per_class": {
+      "AMOUNT_MISMATCH": {
+        "f1": 0.8979591836734694,
+        "fn": 2,
+        "fp": 3,
+        "precision": 0.88,
+        "recall": 0.9166666666666666,
+        "support": 24,
+        "tp": 22
+      },
+      "DUPLICATE": {
+        "f1": 0.9333333333333333,
+        "fn": 3,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "support": 24,
+        "tp": 21
+      },
+      "MISSING": {
+        "f1": 0.923076923076923,
+        "fn": 0,
+        "fp": 4,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "support": 24,
+        "tp": 24
+      },
+      "STATUS_MISMATCH": {
+        "f1": 0.9333333333333333,
+        "fn": 3,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "support": 24,
+        "tp": 21
+      },
+      "UNATTRIBUTED": {
+        "f1": 0.9090909090909091,
+        "fn": 4,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "support": 24,
+        "tp": 20
+      }
+    },
+    "worst_class": "UNATTRIBUTED",
+    "worst_class_recall": 0.8333333333333334,
+    "冲正": {
+      "balance_after": true,
+      "direction": "REVERSAL",
+      "ledger_rows_added": 2,
+      "no_update_used": true,
+      "old_amount_minor": 816457,
+      "raw_rows_added": 2,
+      "reversal_amount_minor": -816457
+    },
+    "对账耗时_s": 1.2309,
+    "故障注入": {
+      "all_balanced": true,
+      "details": [
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "duplicate_push"
+          },
+          "duplicate_ignored_total": 62,
+          "scenario": "duplicate_push"
+        },
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "out_of_order"
+          },
+          "order_reversed": true,
+          "scenario": "out_of_order"
+        },
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "kill_midway"
+          },
+          "killed": true,
+          "partial_balance": true,
+          "restart_ingest": {
+            "accepted": 3603,
+            "delivered": 7206,
+            "duplicate_ignored": 3603,
+            "precision_repaired": 1
+          },
+          "restart_note": "process killed after 3603 delivered events",
+          "scenario": "kill_midway"
+        },
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "downstream_500"
+          },
+          "error": "downstream 500 while closing batch 2026-03-08",
+          "first_call_failed": true,
+          "retry_succeeded": true,
+          "scenario": "downstream_500"
+        },
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "clock_skew_dst"
+          },
+          "both_instants_biz_date": [
+            "2026-03-08",
+            "2026-03-08"
+          ],
+          "dst_assertions": {
+            "details": [
+              {
+                "computed_biz_date": "2026-03-08",
+                "computed_utc": "2026-03-08T06:59:59Z",
+                "local_wall": "2026-03-08T01:59:59",
+                "note": "standard",
+                "ok": true
+              },
+              {
+                "computed_biz_date": "2026-03-08",
+                "computed_utc": "2026-03-08T07:00:01Z",
+                "local_wall": "2026-03-08T03:00:01",
+                "note": "daylight",
+                "ok": true
+              },
+              {
+                "computed_biz_date": "2026-11-01",
+                "computed_utc": "2026-11-01T05:30:00Z",
+                "local_wall": "2026-11-01T01:30:00",
+                "note": "ambiguous_fall_back_resolved_to_first_occurrence",
+                "ok": true
+              },
+              {
+                "computed_biz_date": null,
+                "computed_utc": null,
+                "local_wall": "2026-03-08T02:30:00",
+                "note": "nonexistent_time_rejected",
+                "ok": true
+              }
+            ],
+            "passed": 4,
+            "total": 4
+          },
+          "scenario": "clock_skew_dst",
+          "utc_gap_seconds": 2,
+          "wall_gap_hours": 1
+        },
+        {
+          "balance": {
+            "balanced": true,
+            "delta_minor": 0,
+            "ledger_sum_minor": 1313968124,
+            "raw_sum_minor": 1313968124,
+            "scenario": "precision_loss"
+          },
+          "example": [
+            816457,
+            "precision_repaired_from='8164.570000000000002'"
+          ],
+          "precision_repaired": 93,
+          "scenario": "precision_loss"
+        }
+      ],
+      "n_injections": 6
+    },
+    "证据回放": {
+      "checked": 115,
+      "passed": 115
+    },
+    "账平校验": {
+      "passed": 13,
+      "scenarios": [
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "main_batch"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "same_db_replay"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "full_run"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "full_run"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "after_reversal"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 64273053,
+          "raw_sum_minor": 64273053,
+          "scenario": "full_run"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "duplicate_push"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "out_of_order"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 718954211,
+          "raw_sum_minor": 718954211,
+          "scenario": "kill_midway_partial"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "kill_midway"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "downstream_500"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "clock_skew_dst"
+        },
+        {
+          "balanced": true,
+          "ledger_sum_minor": 1313968124,
+          "raw_sum_minor": 1313968124,
+          "scenario": "precision_loss"
+        }
+      ],
+      "total": 13
+    },
+    "重放一致性": {
+      "hash_first_run": "af0a0d187f174f6e43e38ca4705fe56d6cd5cbfc906620967e7cfebf374b9d0b",
+      "hash_second_run": "af0a0d187f174f6e43e38ca4705fe56d6cd5cbfc906620967e7cfebf374b9d0b",
+      "replayed_batches": [
+        {
+          "biz_date": "2026-03-08",
+          "new_rows": 0,
+          "output_hash": "72326d52070c24ae70b89e89ff59cea14543a9d8e69e9b1efaaa3c5a4dcb34b2",
+          "replay": true
+        }
+      ],
+      "row_counts_after": {
+        "discrepancies": 10,
+        "ledger_entries": 7204,
+        "raw_events": 7204,
+        "resolutions": 10,
+        "settlement_batches": 1
+      },
+      "row_counts_before": {
+        "discrepancies": 10,
+        "ledger_entries": 7204,
+        "raw_events": 7204,
+        "resolutions": 10,
+        "settlement_batches": 1
+      },
+      "same_db_replay_all_noop": true,
+      "two_independent_runs_byte_identical": true,
+      "two_run_bytes": 6891
+    },
+    "陷阱判定依据样例": [
+      {
+        "case_id": "TRAP-0000",
+        "correct": true,
+        "decision_basis": "(R1_idempotency_key_repeated) (source,external_id)=(gateway,GW-TR0000) 被重复消费 1 次，金额完全一致且间隔<3s；重复扣款不是新订单",
+        "expected": "DUPLICATE",
+        "predicted": [
+          "DUPLICATE"
+        ],
+        "scenario": "repeat_charge"
+      },
+      {
+        "case_id": "TRAP-0001",
+        "correct": true,
+        "decision_basis": "(R1_idempotency_key_repeated) (source,external_id)=(gateway,GW-TR0001) 被重复消费 1 次，金额完全一致且间隔<3s；重复扣款不是新订单",
+        "expected": "DUPLICATE",
+        "predicted": [
+          "DUPLICATE"
+        ],
+        "scenario": "repeat_charge"
+      },
+      {
+        "case_id": "TRAP-0015",
+        "correct": true,
+        "decision_basis": "两笔 external_id 不同、金额同为 446330 分、间隔 2s < 3s；各自有三源记录且幂等键不同 → 判定为真实复购，不产生差异",
+        "expected": "NONE",
+        "predicted": [
+          "NONE",
+          "NONE"
+        ],
+        "scenario": "real_repurchase"
+      },
+      {
+        "case_id": "TRAP-0016",
+        "correct": true,
+        "decision_basis": "两笔 external_id 不同、金额同为 146642 分、间隔 2s < 3s；各自有三源记录且幂等键不同 → 判定为真实复购，不产生差异",
+        "expected": "NONE",
+        "predicted": [
+          "NONE",
+          "NONE"
+        ],
+        "scenario": "real_repurchase"
+      }
+    ],
+    "陷阱样本": {
+      "correct": 30,
+      "n_traps": 30,
+      "trap_accuracy": 1.0
+    }
+  }
+}
